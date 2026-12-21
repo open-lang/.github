@@ -37,6 +37,10 @@ previews. You can also try it in the
 | [diff-merge](https://github.com/open-lang/diff-merge) | Diffs, patches and three-way merges of text, olang code and values |
 | [incremental](https://github.com/open-lang/incremental) | Runs again only what a changed input reaches |
 | [vector-graphics](https://github.com/open-lang/vector-graphics) | 2D paths, shapes, measuring and hit testing |
+| [orm](https://github.com/open-lang/orm) | Typed records, queries and migrations on SQLite and PostgreSQL |
+| [codec](https://github.com/open-lang/codec) | Checks JSON, TOML, YAML and `.env` against a shape you describe, and writes its JSON Schema |
+| [fetch](https://github.com/open-lang/fetch) | An HTTP client with retries, rate limits, a cache and typed responses |
+| [mcp](https://github.com/open-lang/mcp) | Servers and clients for the Model Context Protocol |
 
 The libraries are all before 1.0, so their APIs can change. Add one to a
 project with `otc add`:
